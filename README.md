@@ -2,7 +2,7 @@
 
 **Analista programador full stack.** Convierto problemas complejos en software que funciona de punta a punta: desde el análisis y el modelo de datos hasta la interfaz, los tests y el despliegue con Docker.
 
-📍 Canarias, España
+📍 Canarias, España · [LinkedIn](https://www.linkedin.com/in/yfenche-hernandez-rodriguez/)
 
 ![PHP](https://img.shields.io/badge/PHP_8-777BB4?style=flat&logo=php&logoColor=white)
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat&logo=laravel&logoColor=white)
@@ -43,3 +43,5 @@ Módulo para **PrestaShop 1.7** que muestra categorías en un hook de la tienda:
 
 ## 📫 Contacto
 ¿Tienes un proyecto o una vacante donde encaje? Escríbeme y hablamos.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Yfenche_Hernández-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yfenche-hernandez-rodriguez/)
