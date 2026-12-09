@@ -2,7 +2,7 @@
 
 **Analista programador full stack.** Convierto problemas complejos en software que funciona de punta a punta: desde el análisis y el modelo de datos hasta la interfaz, los tests y el despliegue con Docker.
 
-📍 Canarias, España · 🇪🇸 Español nativo
+📍 Canarias, España
 
 ![PHP](https://img.shields.io/badge/PHP_8-777BB4?style=flat&logo=php&logoColor=white)
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat&logo=laravel&logoColor=white)
